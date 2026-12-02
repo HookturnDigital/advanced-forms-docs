@@ -2107,6 +2107,20 @@
 				]
 			}
 		},
+		"Reference/af-field-sanitize.md": {
+			"post_title": "af/field/sanitize",
+			"post_name": "af-field-sanitize",
+			"meta": {
+				"rank_math_title": "af/field/sanitize | Advanced Forms for ACF hook reference",
+				"rank_math_description": "Reference for the af/field/sanitize filter in Advanced Forms for ACF, with signature, example, and parameters.",
+				"rank_math_canonical_url": ""
+			},
+			"taxonomies": {
+				"doc_section": [
+					"Reference"
+				]
+			}
+		},
 		"Reference/af-form-after_fields.md": {
 			"post_title": "af/form/after_fields",
 			"post_name": "af-form-after_fields",

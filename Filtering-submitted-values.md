@@ -36,6 +36,13 @@ Sub field values, such as those within a repeater, group, of flexible content fi
 this filter. Instead, the parent field value is passed through the filter. If you need to modify sub field values, you
 will need to loop through the `$value` variable and apply your modifications to each sub field value.
 
+## Sanitising before storage
+
+When a form stores values in an entry, a post or a user, Advanced Forms sanitises each value with `wp_kses_post()` after
+this filter runs. The value returned by this filter is the value that gets sanitised. Emails, integrations and
+submission hooks still receive the value as it was submitted. To store a field's value without sanitising, use the
+[`af/field/sanitize`](../af-field-sanitize/) filter.
+
 ## Timing and related caveats
 
 The `af/form/submission/value` filter fires before validation. Any custom validation rules added using
