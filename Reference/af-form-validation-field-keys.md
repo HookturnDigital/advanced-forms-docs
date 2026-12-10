@@ -1,8 +1,8 @@
 # `af/form/validation_field_keys`
 
-Controls which field keys a form sends to ACF when ACF validates the form in the browser. With ACF 6.8.13 or later, Advanced Forms sends only the fields in the form's field groups. ACF removes any other posted value before its validation runs.
+Controls which posted field values Advanced Forms lets ACF validate in the browser. With ACF 6.8.13 or later, Advanced Forms removes every posted value that is not in the form's field groups before ACF runs its validation.
 
-Add a key here if your code adds an extra ACF field to a form, for example in `af/form/before_fields`. If you do not add it, that field's rules (such as "required") do not run during browser validation.
+Add a key here if your code adds an extra ACF field to a form, for example in `af/form/before_fields`. If you do not add it, that field's rules (such as "required") do not run during browser validation. Your `af/form/validate` callbacks also do not see that field's value during browser validation.
 
 [htdocs_highlight]
 
@@ -28,7 +28,3 @@ add_filter( 'af/form/validation_field_keys', 'add_extra_validation_field', 10, 2
 
 - `$keys` (array): the top-level field keys of the form. A seamless clone field adds the clone field's key, not the keys of its sub fields.
 - `$form` (array): the form.
-
-## Sub fields
-
-Use the key of the top-level field. Advanced Forms keeps sub field values, such as repeater rows, with their parent field.
