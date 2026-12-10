@@ -6,7 +6,7 @@ Return `false` to store a field's value as it was submitted. Only do this for fi
 
 [htdocs_highlight]
 
-Note, this filter is only available in version x.x.x and later.
+Note, this filter is only available in version 1.9.3.10 and later.
 
 [/htdocs_highlight]
 

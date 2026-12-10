@@ -6,7 +6,7 @@ Add a key here if your code adds an extra ACF field to a form, for example in `a
 
 [htdocs_highlight]
 
-Note, this filter is only available in version x.x.x and later.
+Note, this filter is only available in version 1.9.3.10 and later.
 
 [/htdocs_highlight]
 
